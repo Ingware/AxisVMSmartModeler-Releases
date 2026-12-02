@@ -1,6 +1,6 @@
-# AxisVM Modellgenerator
+# AxisVM Smart Modeler
 
-Der AxisVM Modellgenerator erzeugt aus Bauplänen (PDF) ein AxisVM-Modell. Er läuft als eigene App neben AxisVM und
+Der AxisVM Smart Modeler erzeugt aus Bauplänen (PDF) ein AxisVM-Modell. Er läuft als eigene App neben AxisVM und
 verbindet sich von selbst mit der offenen AxisVM. Es gibt zwei Wege:
 
 - **KI-Assistent:** Eine KI liest die Pläne und macht einen Entwurf des Modells. Der Ingenieur prüft ihn im Gespräch
@@ -15,7 +15,8 @@ Die App gibt es auf Deutsch, Französisch, Italienisch und Englisch.
 ## Herunterladen
 
 Die neueste Version liegt unter [Releases](../../releases/latest):
-`AxisVMModellgenerator_Setup_<Version>.exe`.
+`AxisVMSmartModeler_Setup_<Version>.exe`. Bis Version 1.0.4.0 hiess die App „AxisVM Modellgenerator“ und das
+Setup `AxisVMModellgenerator_Setup_<Version>.exe`.
 
 ## Voraussetzungen
 
@@ -23,15 +24,15 @@ Die neueste Version liegt unter [Releases](../../releases/latest):
 - AxisVM 27 oder AxisVM X8
 - Administratorrechte für das Setup
 - Internetverbindung: Projekte, Pläne und die KI laufen über den Server `ki.loca-software.com`
-- Eine Lizenz für den Modellgenerator; für den KI-Assistenten zusätzlich ein Plansatzpaket
+- Eine Lizenz für den AxisVM Smart Modeler; für den KI-Assistenten zusätzlich ein Plansatzpaket
 
 ## Installieren
 
 1. AxisVM schliessen.
-2. Das Setup ausführen. Es installiert die App nach `C:\Program Files\AxisVM Modellgenerator` und legt Verknüpfungen
+2. Das Setup ausführen. Es installiert die App nach `C:\Program Files\AxisVM Smart Modeler` und legt Verknüpfungen
    im Startmenü und auf dem Desktop an. Für AxisVM X8 legt es zusätzlich das Plugin nach
-   `<AxisVM>\Plugins\Modellgenerator`; AxisVM 27 braucht kein Plugin.
-3. AxisVM starten, dann den Modellgenerator über das Startmenü oder den Desktop. Die App verbindet sich von selbst
+   `<AxisVM>\Plugins\SmartModeler`; AxisVM 27 braucht kein Plugin.
+3. AxisVM starten, dann den AxisVM Smart Modeler über das Startmenü oder den Desktop. Die App verbindet sich von selbst
    mit der laufenden AxisVM.
 
 War AxisVM während der Installation offen, AxisVM einmal neu starten.
@@ -46,6 +47,14 @@ bleiben erhalten.
 - Die App startet nur ein Setup mit gültiger Signatur. Neben jedem Setup liegt dafür eine Datei `.sig`.
 
 Wer lieber von Hand aktualisiert, lädt das neueste Setup hier herunter und führt es aus.
+
+### Umstieg vom AxisVM Modellgenerator (1.0.x)
+
+Die Versionen bis 1.0.4.0 finden das neue Setup nicht von selbst, weil es einen neuen Namen trägt. Das neueste
+Setup einmal hier herunterladen und ausführen. Es entfernt den bisherigen Modellgenerator samt Verknüpfungen und
+Plugin und installiert den AxisVM Smart Modeler. Beim ersten Start übernimmt die App Lizenz, Einstellungen und
+Projekte. Ausnahmen in Firewall oder Virenschutz für `AxisVMModellgenerator.exe` auf
+`C:\Program Files\AxisVM Smart Modeler\AxisVMSmartModeler.exe` umstellen.
 
 ## Daten
 
