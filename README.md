@@ -3,9 +3,12 @@
 Der AxisVM Smart Modeler erzeugt aus Bauplänen (PDF) ein AxisVM-Modell. Er läuft als eigene App neben AxisVM und
 verbindet sich von selbst mit der offenen AxisVM. Es gibt zwei Wege:
 
-- **KI-Assistent:** Eine KI liest die Pläne und macht einen Entwurf des Modells. Der Ingenieur prüft ihn im Gespräch
-  mit ihr und korrigiert, bevor das Modell geschrieben wird. Die KI braucht ein Plansatzpaket.
-- **EasyModeler:** Der Ingenieur zeichnet das Modell selbst auf dem Plan, ohne KI.
+- **Mit KI:** Die KI liest die Pläne und macht einen Entwurf des Modells. Der Ingenieur prüft ihn im Gespräch mit
+  ihr und korrigiert, bevor das Modell geschrieben wird. Die KI braucht ein Plansatzpaket.
+- **Selbst zeichnen:** Der Ingenieur zeichnet das Modell selbst auf dem Plan, ohne KI.
+
+Oben rechts in der App wechselt der Umschalter „Mit KI | Selbst zeichnen“ zwischen beiden. Beide arbeiten am selben
+Entwurf.
 
 Ein geschriebenes Modell lässt sich später nachführen: Die App ändert nur, was sich seit dem letzten Export geändert
 hat, und lässt Änderungen von Hand in AxisVM stehen.
@@ -24,7 +27,7 @@ Setup `AxisVMModellgenerator_Setup_<Version>.exe`.
 - AxisVM 27 oder AxisVM X8
 - Administratorrechte für das Setup
 - Internetverbindung: Projekte, Pläne und die KI laufen über den Server `ki.loca-software.com`
-- Eine Lizenz für den AxisVM Smart Modeler; für den KI-Assistenten zusätzlich ein Plansatzpaket
+- Eine Lizenz für den AxisVM Smart Modeler; für „Mit KI“ zusätzlich ein Plansatzpaket
 
 ## Installieren
 
@@ -58,8 +61,8 @@ Projekte. Ausnahmen in Firewall oder Virenschutz für `AxisVMModellgenerator.exe
 
 ## Daten
 
-Projekte und Pläne liegen auf dem Server `ki.loca-software.com` in Deutschland, auch beim EasyModeler ohne KI. Für
-den KI-Assistenten gehen Planinhalte, Chat und Ergebnisse der Werkzeuge zusätzlich an Anthropic. Fehler und
+Projekte und Pläne liegen auf dem Server `ki.loca-software.com` in Deutschland, auch wenn der Ingenieur selbst
+zeichnet. Mit KI gehen Planinhalte, Chat und Ergebnisse der Werkzeuge zusätzlich an Anthropic. Fehler und
 Abstürze meldet die App mit ihren Protokollen automatisch; „Hilfe › Problem melden…“ schickt einen eigenen Bericht.
 Die Einzelheiten regeln die AGB und der Datenschutzhinweis von Ingware.
 
